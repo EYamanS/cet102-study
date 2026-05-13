@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CET 102 Study
 
-## Getting Started
+An interactive study app for **CET 102 — Information Systems in Education** at Boğaziçi University. Built to cram for the midterm in a single night and actually pass.
 
-First, run the development server:
+**[Live demo →](https://cet102-study.vercel.app)** · Made by [Yaman](https://github.com/yaman-wl)
+
+> _If you're a CET 102 student stuck the night before the exam — this is for you. Free, open source, and your progress stays on your own device._
+
+---
+
+## What it does
+
+| Feature | What it gives you |
+|---------|-------------------|
+| ⚡ **Kodlar Memorize Mode** | The instructor's exact Basic Photo DB code with fill-in blanks. EASY / HARD difficulty toggle. Auto-graded green/red. |
+| ✏️ **Fill-in-the-Blank Quiz** | 17 questions mirroring exam format (the instructor uses paper fill-in-blanks). Auto-checked. Reveal hints. |
+| 💻 **Coding Exercises** | 8 mini exercises with a **live iframe runner**. Write code, click ▶ Run, see it execute. Compare to solutions. |
+| 📖 **Definitions** | 25 flashcards for the written portion. |
+| 🎨 **Cheatsheets** | HTML, CSS + Bootstrap, JavaScript, JSON, REST + fetch — syntax-highlighted, copy-to-clipboard on every code block. |
+| ⏱️ **Mock Exam** | 30-minute timer, 8 random fill-in-blanks + 1 random coding exercise. |
+| 💾 **Progress saved locally** | Zustand + localStorage — close the tab, your progress is still there. |
+| ⭐ **Bookmarks** | Pin sections to the sidebar for quick access. |
+
+## Scope
+
+Midterm 2 of CET 102 covers (weeks 7–14):
+
+- JavaScript fundamentals — variables, control flow, loops, functions, arrays, objects
+- DOM manipulation — `getElementById`, `innerHTML`, `value`, events
+- JSON — `stringify` / `parse`, strict format rules
+- REST APIs — HTTP methods, `fetch` GET/POST, two-`.then()` chain
+- HTML — semantic structure, forms, tables
+- CSS — selectors, box model, specificity
+- Bootstrap — grid system, utility classes, components
+
+Plus, since many students miss Midterm 1, the cheatsheets also cover the earlier HTML / CSS / Bootstrap material.
+
+## Run locally
 
 ```bash
+git clone https://github.com/yaman-wl/cet102-study
+cd cet102-study
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open <http://localhost:3000>.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The fastest path is Vercel — one click:
 
-## Learn More
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yaman-wl/cet102-study)
 
-To learn more about Next.js, take a look at the following resources:
+No env vars, no database. Static-friendly Next.js 16 App Router.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Next.js 16** (App Router, React 19)
+- **TypeScript**
+- **Tailwind CSS 4**
+- **Motion** (animations)
+- **Zustand** (state, persisted to `localStorage`)
+- **Prism.js** (syntax highlighting)
+- **Lucide React** (icons)
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+PRs welcome — especially:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- More fill-in-blank questions (other CET courses, other instructors)
+- Additional coding exercises
+- Translations (the original course is in Turkish + English)
+- Accessibility improvements
+
+To add a quiz question, edit `lib/data.ts`. The `parts` array alternates static text and blank answers. Multiple acceptable answers? Separate with `|` (e.g., `"innerHTML|textContent"`).
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
+
+## Credits
+
+- **Course**: CET 102 — Information Systems in Education and Information Design, Boğaziçi University. Instructor: Oğuz Ak.
+- **Built by**: [Yaman](https://github.com/yaman-wl)
+
+---
+
+<sub>If this helped you pass the exam, drop a ⭐ on GitHub and tell a classmate. That's all the thanks I need.</sub>
