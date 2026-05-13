@@ -156,7 +156,7 @@ export default function Dashboard() {
       </section>
 
       <section className="text-center text-sm text-[var(--color-ink-2)]">
-        <a href="https://github.com/yaman-wl/cet102-study" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-[var(--color-accent)] transition-colors">
+        <a href="https://github.com/EYamanS/cet102-study" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-[var(--color-accent)] transition-colors">
           <Github className="w-4 h-4" /> Open source on GitHub — fork it, share with classmates
         </a>
       </section>

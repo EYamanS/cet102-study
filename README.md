@@ -2,7 +2,7 @@
 
 An interactive study app for **CET 102 — Information Systems in Education** at Boğaziçi University. Built to cram for the midterm in a single night and actually pass.
 
-**[Live demo →](https://cet102-study.vercel.app)** · Made by [Yaman](https://github.com/yaman-wl)
+**[Live demo →](https://cet102-study.vercel.app)** · Made by [Yaman](https://github.com/EYamanS)
 
 > _If you're a CET 102 student stuck the night before the exam — this is for you. Free, open source, and your progress stays on your own device._
 
@@ -38,7 +38,7 @@ Plus, since many students miss Midterm 1, the cheatsheets also cover the earlier
 ## Run locally
 
 ```bash
-git clone https://github.com/yaman-wl/cet102-study
+git clone https://github.com/EYamanS/cet102-study
 cd cet102-study
 npm install
 npm run dev
@@ -50,7 +50,7 @@ Open <http://localhost:3000>.
 
 The fastest path is Vercel — one click:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yaman-wl/cet102-study)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/EYamanS/cet102-study)
 
 No env vars, no database. Static-friendly Next.js 16 App Router.
 
@@ -82,7 +82,7 @@ MIT — see [LICENSE](./LICENSE).
 ## Credits
 
 - **Course**: CET 102 — Information Systems in Education and Information Design, Boğaziçi University. Instructor: Oğuz Ak.
-- **Built by**: [Yaman](https://github.com/yaman-wl)
+- **Built by**: [Yaman](https://github.com/EYamanS)
 
 ---
 

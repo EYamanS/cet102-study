@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "Interactive study app for CET 102 (Information Systems): JavaScript, JSON, REST API, HTML, CSS, Bootstrap. Fill-in-blank quizzes, live code exercises, mock exam.",
   keywords: ["CET 102", "study", "JavaScript", "REST API", "JSON", "Bootstrap", "midterm", "Boğaziçi"],
-  authors: [{ name: "Yaman", url: "https://github.com/yaman-wl" }],
+  authors: [{ name: "Yaman", url: "https://github.com/EYamanS" }],
   openGraph: {
     title: "CET 102 Study · by Yaman",
     description: "Interactive study app — fill-in-blank drills, live coding exercises, mock exam.",

@@ -14,10 +14,10 @@ export function BrandFooter() {
       <div className="flex flex-col md:flex-row items-center justify-between gap-3 text-sm text-[var(--color-ink-2)]">
         <div className="flex items-center gap-2">
           <Sparkles className="w-4 h-4 text-[var(--color-accent)]" />
-          <span>Made with care by <a href="https://github.com/yaman-wl" className="brand-gradient font-bold" target="_blank" rel="noopener noreferrer">Yaman</a></span>
+          <span>Made with care by <a href="https://github.com/EYamanS" className="brand-gradient font-bold" target="_blank" rel="noopener noreferrer">Yaman</a></span>
         </div>
         <div className="flex items-center gap-4">
-          <a href="https://github.com/yaman-wl/cet102-study" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-[var(--color-accent)] transition-colors">
+          <a href="https://github.com/EYamanS/cet102-study" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-[var(--color-accent)] transition-colors">
             <Github className="w-4 h-4" />
             <span>Open source · star on GitHub</span>
           </a>
@@ -33,7 +33,7 @@ export function BrandFooter() {
 export function BrandBadge() {
   return (
     <a
-      href="https://github.com/yaman-wl"
+      href="https://github.com/EYamanS"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center gap-1.5 text-xs text-[var(--color-ink-2)] hover:text-[var(--color-accent)] transition-colors"
